@@ -1,0 +1,1 @@
+Disini, saya akan menjelaskan pada bagian Add User. Add User digunakan untuk menambahkan data baru ke dalam database. Isinya seperti nama, username, password, email, dan role. Setelah di run, outputnya akan menampilkan pesan sukses dan data user tersimpan di database. Jika terjadi kesalahan seperti kesamaan username, maka akan ditampilkan error.
